@@ -1,0 +1,48 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Primeira aplicação — ArenaCash</title>
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body>
+<div class="app-shell">
+  <header class="app-header app-header--center">
+    <a class="app-header__back" href="education-3.html" aria-label="Voltar"><i data-lucide="arrow-left"></i></a>
+    <h1 class="app-header__title">Primeira aplicação</h1>
+  </header>
+  <main class="app-content app-content--footer-cta">
+    <div class="card" style="margin-bottom:24px">
+      <p class="product-card__name">CDB Arena Iniciante</p>
+      <p class="product-card__subtitle"><span class="num">12,3% a.a.</span> · Risco baixo</p>
+    </div>
+    <h2 class="page-heading" style="font-size:18px">Quanto você quer investir?</h2>
+    <label class="form-label" for="amount-input">Valor</label>
+    <input class="form-input num" id="amount-input" type="text" value="100,00" inputmode="decimal">
+    <p class="form-hint">Saldo disponível: <span class="num">R$ 100,00</span></p>
+    <div class="chip-group">
+      <button type="button" class="chip" data-amount="50">R$ 50</button>
+      <button type="button" class="chip chip--active" data-amount="100">R$ 100</button>
+      <button type="button" class="chip" data-amount="200">R$ 200</button>
+    </div>
+    <div class="card">
+      <p class="summary-card__title">Resumo da aplicação</p>
+      <div class="summary-card__row"><span>Valor aplicado</span><span class="num" id="summary-amount">R$ 100,00</span></div>
+      <div class="summary-card__row"><span>Rentab. referencia</span><span class="num">12,3% a.a.</span></div>
+      <div class="summary-card__row"><span>Liquidez</span><span>D+1</span></div>
+      <div class="summary-card__row"><span>Vencimento</span><span>12 meses</span></div>
+    </div>
+    <div class="pa-footer"><img src="assets/img/product-arena-logo.svg" alt="Product Arena"></div>
+  </main>
+  <div class="sticky-footer">
+    <a class="btn-primary" id="confirm-btn" href="success.html">Confirmar aplicação</a>
+    <p class="sticky-footer__legal">Ao confirmar, você aceita os termos do produto.</p>
+  </div>
+</div>
+</body>
+</html>
+
